@@ -15,7 +15,7 @@ RUN go mod download
 COPY . .
 
 # build aplikasi dengan output binary bernama "app"
-RUN go build -o server
+RUN go build -o server ./cmd/server.go
 
 # beritahu port yang digunakan
 EXPOSE 7860
